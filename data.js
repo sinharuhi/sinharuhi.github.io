@@ -14,8 +14,8 @@ window.PORTFOLIO = {
   resume: "assets/Ruhi_Sinha_Resume.pdf",
 
   contact: {
-    email: "",                        // e.g. "name@example.com"
-    linkedin: "",                     // e.g. "https://www.linkedin.com/in/handle"
+    email: "ruhisinha1707@gmail.com",
+    linkedin: "https://www.linkedin.com/in/ruhisinha",
     github: "https://github.com/sinharuhi",
     phone: ""
   },
