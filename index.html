@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruhi Sinha | Oracle PL/SQL & Big Data Developer</title>
+  <meta name="description" content="Portfolio of Ruhi Sinha, an Oracle PL/SQL and Spark-Scala developer with about 7 years of experience building data pipelines and reporting systems for global banks.">
+  <meta property="og:title" content="Ruhi Sinha | Oracle PL/SQL & Big Data Developer">
+  <meta property="og:description" content="Oracle, PL/SQL, Spark-Scala and Hadoop developer. Experience, skills and resume.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%237c3aed'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>RS</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved or system theme before first paint (no flash).
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home"><span class="brand-mark" data-initials></span><span data-name></span></a>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 data-name></h1>
+          <p class="hero-title gradient-text" data-title></p>
+          <p class="hero-tagline" data-tagline></p>
+          <p class="hero-location" data-location-wrap hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span data-location></span>
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" data-resume download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download Resume
+            </a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <div class="socials" data-socials></div>
+        </div>
+        <div class="hero-photo reveal">
+          <div class="photo-ring">
+            <div class="photo">
+              <img data-photo alt="Portrait of Ruhi Sinha" hidden>
+              <span class="photo-initials" data-initials></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span>01.</span> About me</h2>
+        <div class="about-grid">
+          <div class="about-text reveal" data-about></div>
+          <div class="stats reveal" data-stats></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal"><span>02.</span> Skills</h2>
+        <div class="skills-grid" data-skills></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span>03.</span> Experience</h2>
+        <ol class="timeline" data-experience></ol>
+      </div>
+    </section>
+
+    <!-- Education & certifications -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal"><span>04.</span> Education &amp; Certifications</h2>
+        <div class="edu-grid">
+          <div class="edu-list" data-education></div>
+          <div class="cert-list" data-certifications></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <h2 class="section-title center"><span>05.</span> Let's connect</h2>
+          <p class="contact-lead">I'm open to new opportunities and collaborations. Reach out through any of the channels below, or download my resume.</p>
+          <div class="contact-links" data-contact></div>
+          <a class="btn btn-primary" data-resume download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download Resume (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span data-year></span> <span data-name></span>. Built with HTML, CSS &amp; JS, hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+</body>
+</html>
