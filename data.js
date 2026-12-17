@@ -21,13 +21,13 @@ window.PORTFOLIO = {
   },
 
   about: [
-    "I'm a software developer with about 7 years of experience designing, building and supporting applications on Oracle, the Big Data ecosystem and .NET.",
+    "I'm a software developer with 10 years of experience designing, building and supporting applications on Oracle, the Big Data ecosystem and .NET.",
     "Most of my work has been for banking clients such as Barclays and Deutsche Bank: risk, finance and treasury feeds, MI reporting automation, and Spark-Scala pipelines that move data from Oracle into Hadoop. Earlier I supported a C#/AutoCAD engineering design tool for Southern California Edison.",
     "I enjoy turning messy business requirements into clean, well-tested data flows, and I like mentoring new team members along the way."
   ],
 
   stats: [
-    { value: "7+", label: "Years of experience" },
+    { value: "10+", label: "Years of experience" },
     { value: "4", label: "Enterprise projects" },
     { value: "3", label: "Global clients" }
   ],
